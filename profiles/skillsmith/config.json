@@ -4,7 +4,9 @@
       "id": "nearai",
       "endpointType": "openai-compat",
       "baseUrl": "https://cloud-api.near.ai/v1",
-      "apiKey": "<NEARAI_API_KEY>"
+      "apiKey": "<NEARAI_API_KEY>",
+      "modelDiscovery": "static",
+      "staticModels": ["z-ai/glm-5.2", "zai-org/GLM-5.1-FP8"]
     }
   ],
   "agents": [
