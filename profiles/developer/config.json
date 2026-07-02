@@ -32,14 +32,14 @@
       "id": "worker-1",
       "role": "worker",
       "defaultProvider": "nearai",
-      "defaultModel": "z-ai/glm-5.2",
+      "defaultModel": "zai-org/GLM-5.1-FP8",
       "enabledSkills": ["files-read"]
     },
     {
       "id": "worker-2",
       "role": "worker",
       "defaultProvider": "nearai",
-      "defaultModel": "z-ai/glm-5.2",
+      "defaultModel": "zai-org/GLM-5.1-FP8",
       "enabledSkills": ["git-read"]
     }
   ]
