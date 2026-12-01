@@ -1,6 +1,6 @@
 # chai-examples
 
-Example profiles and skills for [chai](https://github.com/chora-ai/chai).
+Example profiles and skills for [chai](https://git.chora.studio/chora-studio/chai).
 
 ## Versions
 
